@@ -30,7 +30,7 @@ jobs:
   bump_version_pr:
     needs: draft_release
     if: github.event_name != 'workflow_dispatch'
-    uses: srz-zumix/go-gh-extension/.github/workflows/reusable-bump-version-pr.yml@f204c2c5026d4df4f17bbb5d7ccb4abd0e59fbc0 # v0.7.11
+    uses: srz-zumix/go-gh-extension/.github/workflows/reusable-bump-version-pr.yml@04062f56bf02149601d1ccc4834861a11f01526e # v0.7.13
     permissions:
       contents: write
       pull-requests: write
